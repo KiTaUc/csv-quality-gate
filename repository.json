@@ -1,0 +1,12 @@
+{
+  "repository": "csv-quality-gate",
+  "title": "CSV Quality Gate",
+  "description": "Локальная проверка CSV: разделитель, согласованность столбцов, пропуски и повторяющиеся строки.",
+  "topics": [
+    "csv",
+    "data-quality",
+    "nodejs",
+    "cli",
+    "data-analysis"
+  ]
+}

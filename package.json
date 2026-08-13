@@ -1,0 +1,13 @@
+{
+  "name": "csv-quality-gate",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "csv-quality-gate": "src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.mjs"
+  },
+  "license": "MIT"
+}
